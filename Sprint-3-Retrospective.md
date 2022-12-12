@@ -8,6 +8,8 @@
 
 * More recipes added to the database.
 
+* Unit testing is in place for the application and effectively tests all of its core functionality.
+
 * CSS styling added
 
 
