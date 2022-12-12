@@ -25,7 +25,7 @@
 **Attendance:** Dominic Gueccia, Youssef Abdouni, Migen Kapo, Brandon Denha, Syed Tanveer
 
 
-**Discussion & Decisions: **
+**Discussion & Decisions:**
 
 
 ## 27th September 2022
@@ -64,7 +64,7 @@
 **Attendance:** Dominic Gueccia, Youssef Abdouni, Syed Tanveer, Brandon Denha
 
 
-**Discussion & Decisions: **
+**Discussion & Decisions:**
 
 
 ## 1st October 2022
@@ -77,7 +77,7 @@
 **Attendance:** Dominic Gueccia, Youssef Abdouni, Syed Tanveer, Brandon Denha
 
 
-**Discussion & Decisions: **
+**Discussion & Decisions:**
 
 
 ## 2nd October 2022
@@ -103,7 +103,7 @@
 **Attendance:** Dominic Gueccia, Youssef Abdouni, Migen Kapo, Brandon Denha
 
 
-**Discussion & Decisions: **
+**Discussion & Decisions:**
 
 
 ## 15th October 2022
@@ -151,7 +151,7 @@
 **Attendance:** Dominic Gueccia, Youssef Abdouni, Migen Kapo, Brandon Denha, Syed Tanveer
 
 
-**Discussion & Decisions: **
+**Discussion & Decisions:**
 ## 11th December 2022
 **Start Time:** 9:17 PM
 
@@ -162,5 +162,5 @@
 **Attendance:** Dominic Gueccia, Brandon Denha, Youssef Abdouni, Syed Tanveer
 
 
-**Discussion & Decisions: **
+**Discussion & Decisions:**
 
