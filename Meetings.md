@@ -1,7 +1,9 @@
 ## 20th September 2022
-### Start time: 7:04 PM
-### End time: 8:00 PM
-### Attendance: Syed Tanveer, Migen Kapo, Brandon Denha, Dominic Gueccia, Youssef Abdouni
+
+***
+Start time: 7:04 PM
+End time: 8:00 PM
+Attendance: Syed Tanveer, Migen Kapo, Brandon Denha, Dominic Gueccia, Youssef Abdouni
 
 ## 26th September 2022
 Start Time: 9:25 PM
