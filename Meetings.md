@@ -187,10 +187,10 @@
 
 
 ## 17th November 2022
-**Start Time:** 7:00 PM
+**Start Time:** 8:10 PM
 
 
-**End Time:** 9:54 PM
+**End Time:** 10:27 PM
 
 
 **Attendance:** Dominic Gueccia, Youssef Abdouni, Brandon Denha, Syed Tanveer
@@ -204,10 +204,10 @@
 
 
 ## 29th November 2022
-**Start Time:** 7:00 PM
+**Start Time:** 10:00 PM
 
 
-**End Time:** 9:54 PM
+**End Time:** 11:32 PM
 
 
 **Attendance:** Dominic Gueccia, Brandon Denha, Syed Tanveer
