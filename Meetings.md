@@ -8,11 +8,11 @@ End time: 8:00 PM
 Attendance: Syed Tanveer, Migen Kapo, Brandon Denha, Dominic Gueccia, Youssef Abdouni
 
 Discussion & Decisions: 
-Members are looking into React Native Tutorials and setting it up to build application UI.
-TA talked about assigning tasks, and sprints. 
-Discussing about developing basic UI, splash page when app is loading, menu bar on the first screen that allows users to choose options for recipes. 
-Decisions: Switching to Flutter from React for building App UI. Everyone agreed. Flutter is easier to use. 
-Learn to use Flutter till next week. 
+* Members are looking into React Native Tutorials and setting it up to build application UI.
+* TA talked about assigning tasks, and sprints. 
+* Discussing about developing basic UI, splash page when app is loading, menu bar on the first screen that allows users to choose options for recipes. 
+* Switching to Flutter from React for building App UI. Everyone agreed. Flutter is easier to use. 
+* Learn to use Flutter till next week. 
 
 
 ## 26th September 2022
