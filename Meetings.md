@@ -175,11 +175,15 @@
 **End Time:** 9:54 PM
 
 
-**Attendance:** Dominic Gueccia, Brandon Denha, Syed Tanveer
+**Attendance:** Dominic Gueccia, Youssef Abdouni, Brandon Denha, Syed Tanveer
 
 
 **Discussion & Decisions:** 
-
+* Switch to eclipse to complete assignment.
+* Meeting to check how everyone's progress is going and to fix bugs.
+* Brandon got help on fixing javascript functions from group.
+* Syed fixed some css issues he was having with help from group.
+* Gave more tasks to continue work and stay on track.
 
 
 ## 17th November 2022
@@ -189,11 +193,14 @@
 **End Time:** 9:54 PM
 
 
-**Attendance:** Dominic Gueccia, Brandon Denha, Syed Tanveer
+**Attendance:** Dominic Gueccia, Youssef Abdouni, Brandon Denha, Syed Tanveer
 
 
 **Discussion & Decisions:** 
-
+* Syed was working on frontend and group assisted some problems he was having.
+* Checked on progress on all group members.
+* Dominic fixed certain bugs group members had.
+* Planned to continue working on frontend more than backend because backend was almost completed.
 
 
 ## 29th November 2022
@@ -204,7 +211,6 @@
 
 
 **Attendance:** Dominic Gueccia, Brandon Denha, Syed Tanveer
-
 
 **Discussion & Decisions:** 
 * Add formatting for website. Styling. 
