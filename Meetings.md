@@ -1,13 +1,13 @@
 ## 20th September 2022
-Start time: 7:04 PM
+**Start time:** 7:04 PM
 
 
-End time: 8:00 PM
+**End time:** 8:00 PM
 
 
-Attendance: Syed Tanveer, Migen Kapo, Brandon Denha, Dominic Gueccia, Youssef Abdouni
+**Attendance:** Syed Tanveer, Migen Kapo, Brandon Denha, Dominic Gueccia, Youssef Abdouni
 
-Discussion & Decisions: 
+**Discussion & Decisions:**
 * Members are looking into React Native Tutorials and setting it up to build application UI.
 * TA talked about assigning tasks, and sprints. 
 * Discussing about developing basic UI, splash page when app is loading, menu bar on the first screen that allows users to choose options for recipes. 
