@@ -168,6 +168,33 @@
 * Overall Styling for the website.
 * Add recipes and ingredients to the website.
 
+## 10th November 2022
+**Start Time:** 7:00 PM
+
+
+**End Time:** 9:54 PM
+
+
+**Attendance:** Dominic Gueccia, Brandon Denha, Syed Tanveer
+
+
+**Discussion & Decisions:** 
+
+
+
+## 17th November 2022
+**Start Time:** 7:00 PM
+
+
+**End Time:** 9:54 PM
+
+
+**Attendance:** Dominic Gueccia, Brandon Denha, Syed Tanveer
+
+
+**Discussion & Decisions:** 
+
+
 
 ## 29th November 2022
 **Start Time:** 7:00 PM
