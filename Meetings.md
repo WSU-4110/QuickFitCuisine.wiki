@@ -1,3 +1,4 @@
+# All meeting minutes were taken by Syed Tanveer
 ## 20th September 2022
 **Start time:** 7:04 PM
 
