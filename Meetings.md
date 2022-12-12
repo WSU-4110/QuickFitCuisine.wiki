@@ -1,4 +1,8 @@
-# All meeting minutes were taken by Syed Tanveer
+**_All meeting minutes were taken by Syed Tanveer_**
+***
+
+
+
 ## 20th September 2022
 **Start time:** 7:04 PM
 
@@ -251,4 +255,3 @@
 * Errors encountered in github actions. Build is successful in eclipse but not in github actions using Maven. 
 * Tried using TravisCI but does not allow usage because of reached user limit. 
 * Will email TA for more information. 
-
